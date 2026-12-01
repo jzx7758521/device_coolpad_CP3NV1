@@ -1,0 +1,3 @@
+on init
+    export PATH /sbin:/system/bin
+    write /sys/class/backlight/sprd_backlight/brightness 150
