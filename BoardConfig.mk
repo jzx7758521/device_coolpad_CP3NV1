@@ -64,7 +64,8 @@ TW_BRIGHTNESS_PATH := /sys/class/backlight/sprd-backlight/brightness
 TW_MAX_BRIGHTNESS_SYSCALL := 255
 TW_DEFAULT_LANGUAGE := zh_CN
 TW_EXTRA_LANGUAGES := true
-TW_INCLUDE_JPEG := true
+# 最小 manifest 里没有 external/jpeg：开 JPEG 会让 libminuitwrp 报 missing dependencies: external/jpeg, libjpeg
+TW_INCLUDE_JPEG := false
 TW_EXCLUDE_TWRPAPP := true
 TW_USE_TOOLBOX := true
 TW_NO_SCREEN_BLANK := true
