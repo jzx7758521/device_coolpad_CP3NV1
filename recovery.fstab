@@ -1,0 +1,15 @@
+# mount point     fstype   device                          flags
+/system_root     ext4     /dev/block/mapper/system_a      flags=display="System";slotselect;wait
+/system_ext      ext4     /dev/block/mapper/system_ext_a  flags=display="System_Ext";slotselect;wait
+/vendor          ext4     /dev/block/mapper/vendor_a      flags=display="Vendor";slotselect;wait
+/odm             ext4     /dev/block/mapper/odm_a         flags=display="ODM";slotselect;wait
+/product         ext4     /dev/block/mapper/product_a     flags=display="Product";slotselect;wait
+/vendor_dlkm     ext4     /dev/block/mapper/vendor_dlkm_a  flags=display="Vendor_DLKM";slotselect;wait
+/metadata        ext4     /dev/block/by-name/metadata     flags=display="Metadata";check
+/data            ext4     /dev/block/by-name/userdata     flags=display="Data";wipeingui;wipeduringfactoryreset;check
+/boot            emmc     /dev/block/by-name/boot_a       flags=display="Boot";slotselect;backup=1
+/vendor_boot     emmc     /dev/block/by-name/vendor_boot_a flags=display="Vendor_Boot";slotselect;backup=1
+/misc            emmc     /dev/block/by-name/misc         flags=display="Misc";backup=1
+/prodnv          emmc     /dev/block/by-name/prodnv       flags=display="Prodnv";backup=1
+/calinv          emmc     /dev/block/by-name/calinv       flags=display="Calinv";backup=1
+/persist         emmc     /dev/block/by-name/persist      flags=display="Persist";backup=1
